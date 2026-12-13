@@ -8,6 +8,6 @@
  * 브라우저에서 누구나 볼 수 있는 파일입니다.
  */
 window.AI_OFFICE_CONFIG = {
-  googleClientId: "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
-  relayBaseUrl: "https://your-relay.onrender.com"
+  googleClientId: "792609966745-kmu1icrtn9cov2bqtq6lfonreco7pqel.apps.googleusercontent.com",
+  relayBaseUrl: "https://ai-office-relay-vwxi.onrender.com"
 };
